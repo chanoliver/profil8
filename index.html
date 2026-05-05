@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Můj Profil</title>
+    <!-- Připojení stávajícího stylopisu -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigační menu -->
+    <nav>
+        <ul>
+            <li><a href="#/home">Domů</a></li>
+            <li><a href="#/interests">Zájmy</a></li>
+            <li><a href="#/skills">Dovednosti</a></li>
+        </ul>
+    </nav>
+
+    <!-- Kontejner pro dynamický obsah -->
+    <div id="app"></div>
+
+    <!-- Připojení JavaScriptových souborů (nejprve views, pak app.js) -->
+    <script src="views/home.js"></script>
+    <script src="views/interests.js"></script>
+    <script src="views/skills.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
